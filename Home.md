@@ -1,1 +1,1 @@
-**Esta es la wiki de github**
+**Wiki de la app cine**
