@@ -1,3 +1,34 @@
+**Descripción del proyecto**
+
+-----
+
+<div style="text-align: justify">
+
+Una Empresa necesita una aplicación móvil para administrar la cartelera de los cines que pertenezcan a su grupo. El fin de la aplicación es que el usuario pueda consultar la cartelera del cine al que desee asistir seleccionado las diferentes sucursales disponibles, así como los horarios disponibles de las películas, podrá consultar los asientos disponibles en la sala, podrá ver los próximos estrenos. Así mismo podrá hacer la compra de los boletos para la función ala que desee asistir. 
+En la aplicación el usuario podrá buscar la película que desee, y cada película contará con una calificación por parte de los usuarios que será en una escala del 0 al 5. El administrador podrá ingresar, editar o eliminar lo que desee de la cartelera para ofrecer un mejor servicio. 
+La aplicación contará con anuncios ya sean externos o de las mismas películas disponibles, para dar a conocer mejor lo ofrecido. 
+
+
+
+
+**Captura de requerimientos funcionales**
+
+-----
+
+1.- El sistema debe de registrar a los clientes y administradores de la cartelera.
+
+2.-
+
+
+
+**Lenguajes y tecnologías**
+
+-----
+
+El backend para esta aplicación se hará con nodejs con el framework expressjs. Para fines de esta materia se usará la base de datos de oracle, para ello node cuenta con un módulo para poder trabajar con bases de datos oracle llamado "node-oracle", no se trabajarán con ORMs debido a que la materia exige que se ponga el sql directo al código. Las dependecias que se usarán por defecto serán: morgan, dotenv y nodemon.
+
+Para la parte visual se usará el lenguaje dart con su framework flutter; la cual nos ofrece una forma de hacer aplicaciones móviles multiplataforma, además de que es buena para un desarrollo ágil,el tiempo de entrega del proyecto es reducido es ppor eso que se optó por usar esta tecnología para la parte visual.
+
 **Casos de uso**
 
 Tareas a realizar creando su endpoint correspondiente
