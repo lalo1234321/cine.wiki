@@ -17,7 +17,21 @@ La aplicación contará con anuncios ya sean externos o de las mismas películas
 
 1.- El sistema debe de registrar a los clientes y administradores de la cartelera.
 
-2.-
+2.-Un administrador  podrá registrar los cines, con la cantidad de salas y asientos por sala.
+
+3.-El administrador debe de registrar las películas que se reproduciran en una sala de un cine.
+
+4.-El cliente debe de ser capaz de visualizar los cines disponibles.
+
+5.-El cliente podrá ver las películas que se reproducirán en un cine.
+
+6.-El cliente tendrá la opción de comprar un boleto de película.
+
+7.-El sistema debe logear a un cliente o un administrador.
+
+8.-Los administradores una vez logeados tendrán una lista de opciones; ver todos los clientes registrados, administrar cartelera de un cine, registrar un cine.
+
+9.-
 
 
 
