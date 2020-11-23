@@ -1,1 +1,1 @@
-**Wiki para la app del cine**
+**Wiki cine**
