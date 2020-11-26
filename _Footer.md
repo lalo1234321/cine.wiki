@@ -15,7 +15,7 @@ La aplicación contará con anuncios ya sean externos o de las mismas películas
 
 -----
 
-1.- El sistema debe de registrar a los clientes y administradores de la cartelera.
+1.-El sistema debe de registrar a los clientes y administradores de la cartelera.
 
 2.-Un administrador  podrá registrar los cines, con la cantidad de salas y asientos por sala.
 
@@ -35,8 +35,15 @@ La aplicación contará con anuncios ya sean externos o de las mismas películas
 
 10.-
 
+**Captura de requerimientos no funcionales**
 
+-------
 
+1.-El sistema debe de funcionar con una base de datos relacional.
+
+2.-La aplicación tendrá una arquitectura cliente servidor.
+
+3.-
 **Lenguajes y tecnologías**
 
 -----
@@ -78,4 +85,14 @@ Tareas a realizar creando su endpoint correspondiente
 **Responsables:** Sin asignar
 
 **Resumen:** Un usuario debe de logearse, para ello se tuvo que haber registrado y así poner las credenciales necesarias en los camppos solicitados del login, una vez que se logea un usuario entrará a una pantalla donde se mostrarán las películas 
+
+
+**Diagrama er**
+
+![Proyecto Cine - Diagrama ER](https://user-images.githubusercontent.com/64877172/100386466-0a350900-2feb-11eb-9857-e1149255faa5.png)
+
+------
+
+
+**Diccionario de datos**
 
