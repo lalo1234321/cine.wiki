@@ -31,7 +31,8 @@ La aplicación contará con anuncios ya sean externos o de las mismas películas
 
 8.-Los administradores una vez logeados tendrán una lista de opciones; ver todos los clientes registrados, administrar cartelera de un cine, registrar un cine.
 
-9.-
+9.-El administrador podrá buscar a los clientes por medio de un buscador que desplegará todos los clientes que coincidan con el texto escrito en el buscador
+
 
 
 
