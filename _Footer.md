@@ -33,7 +33,9 @@ La aplicación contará con anuncios ya sean externos o de las mismas películas
 
 9.-El administrador podrá buscar a los clientes por medio de un buscador que desplegará todos los clientes que coincidan con el texto escrito en el buscador
 
-10.-
+10.-El administrador podrá ver los boletos comprados en un cine
+
+
 
 **Captura de requerimientos no funcionales**
 
@@ -43,7 +45,12 @@ La aplicación contará con anuncios ya sean externos o de las mismas películas
 
 2.-La aplicación tendrá una arquitectura cliente servidor.
 
-3.-
+3.-El lenguaje que se usará para el backend será javascript(nodejs)
+
+4.-Para el frontend se ocupará el lenguaje de dart con flutter
+
+5.-La base de datos será la de Oracle 11g
+
 **Lenguajes y tecnologías**
 
 -----
