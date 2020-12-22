@@ -59,6 +59,8 @@ El backend para esta aplicación se hará con nodejs con el framework expressjs.
 
 Para la parte visual se usará el lenguaje dart con su framework flutter; la cual nos ofrece una forma de hacer aplicaciones móviles multiplataforma, además de que es buena para un desarrollo ágil,el tiempo de entrega del proyecto es reducido es ppor eso que se optó por usar esta tecnología para la parte visual.
 
+También será una aplicación web que tenga la misma funcionalidad es por eso que se optó por realizar una api rest para el backend, para que así se pueda reutilizar ese código y sólo concentrarse en la parte visual del desarrollo web y móvil.
+
 **Casos de uso**
 
 Tareas a realizar creando su endpoint correspondiente
