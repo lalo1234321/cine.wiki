@@ -91,10 +91,66 @@ Tareas a realizar creando su endpoint correspondiente
 
 **Final fallido:** El las credenciales no coiniciden con las registradas
 
-**Responsables:** Sin asignar
+**Responsables:** @lalo1234321
 
 **Resumen:** Un usuario debe de logearse, para ello se tuvo que haber registrado y así poner las credenciales necesarias en los camppos solicitados del login, una vez que se logea un usuario entrará a una pantalla donde se mostrarán las películas 
 
+--------
+
+**Caso de uso:** Un administrador registra un género de película
+
+**Actor:** Administrador
+
+**Final esperado:** El género queda registrado exitosamente en el sistema
+
+**Final fallido:** Al registrar el género, el payload del jsonWebToken no coincide  con la información de un administrador.
+
+**Responsables:** @lalo1234321
+
+**Resumen:** El administrador al ingresar a su cuenta podrá registrar los géneros que se reproducirán en el cine.
+
+-------
+**Caso de uso:** Un administrador registra un cine con sus salas y asientos 
+
+**Actor:** Administrador
+
+**Final esperado:** El cine queda registrado exitosamente. 
+
+**Final fallido:** El registro no contiene los datos requeridos, el TOKEN asignado no es valido.
+
+**Responsables:** @Dreamville-web, @lalo1234321
+
+**Resumen:** El administrador podra registrar un nuevo cine ingresando los datos requeridos.
+
+------
+
+**Caso de uso:** Administrador registra una película
+
+**Actor:** Administrador
+
+**Final esperado:** La película queda registrada en la base de datos
+
+**Final fallido:** Si se ingresa un género que no está registrado, y si el usuario no es administador
+
+**Responsables:** @Dreamville-web, @lalo1234321
+
+**Resumen:** El administrador tendrá la opción de registrar una película que podrá ser reproducida en todos los cines registrados
+
+------
+
+**Caso de uso:** 
+
+**Actor:**
+
+**Final esperado:**
+
+**Final fallido:**
+
+**Responsables:**
+
+**Resumen:**
+
+------
 
 **Diagrama er**
 
