@@ -138,17 +138,45 @@ Tareas a realizar creando su endpoint correspondiente
 
 ------
 
-**Caso de uso:** 
+**Caso de uso:** Administrador visualiza todos los clientes o uno en específico por medio de su id
 
-**Actor:**
+**Actor:** Administrador 
 
-**Final esperado:**
+**Final esperado:** Obtiene toda la información de los clientes o de un cliente.
 
-**Final fallido:**
+**Final fallido:** No se encuentra al cliente o la base de datos esta vacia 
 
-**Responsables:**
+**Responsables:** @Dreamville-web, @lalo1234321
 
-**Resumen:**
+**Resumen:** EL administrador podra consultar o buscar uno o todos los usuarios registrados en el sistema 
+
+-------
+
+**Caso de uso:**  Administrador visualiza las películas registradas en el sistema, o una película por nombre
+
+**Actor:** Administrador 
+
+**Final esperado:**  Obtiene todas las peliculas registradas en el sistema 
+
+**Final fallido:** La base de datos no cuenta con registros en la tabla movie
+
+**Responsables:** @Dreamville-web, @lalo1234321
+
+**Resumen:** El administrador podra consultar las peliculas registradas, pueden ser todas o una en especifico 
+
+------
+
+**Caso de uso:** Administrador visualiza cine registrados con el número de salas y asientos por sala, busca un cine por su nombre y locación
+
+**Actor:** Administrador 
+
+**Final esperado:** Obtiene los cienes registrados en el sistema o un cine con el número de salas y asientospor sala
+
+**Final fallido:** No se encuentra el cine o la base de datos esta vacia 
+
+**Responsables:** @Dreamville-web, @lalo1234321
+
+**Resumen:** El administrador podra consultar los cines registrados o un cine en particular por su nombre y locación 
 
 ------
 
