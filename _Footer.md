@@ -180,6 +180,103 @@ Tareas a realizar creando su endpoint correspondiente
 
 ------
 
+**Caso de uso:** Administrador registrar a un película para ser reproducida en un cine y en una sala específica
+
+**Actor:** Administrdor
+
+**Final esperado:** El administrador registra exitosamente una película para ser reproducida en el cine especificado y en su sala correspondiente
+
+**Final fallido:** El usuario no está registrado como administrador, la película insertada no ha sido registrado con anterioridad o la película ya ha sido regisrada en el apartado de reproducción.
+
+**Responsables:** @Dreamville-web, @lalo1234321
+
+**Resumen:** Un administrador tendrá que especificar el cine, la sala, hora para que una película sea reproducida
+
+-------
+
+**Caso de uso:** Cualquier usuario puede ver las películas que se reproducirán en un cine en un día específico
+
+**Actor:** Cliente  y administrador  
+
+**Final esperado:** EL cliente o el administrador logran visualizar las películas que se reproducirán en un cine y en un día específico
+
+**Final fallido:** No se proporciona el token
+
+**Responsables:** @Dreamville-web, @lalo1234321
+
+**Resumen:** Cualquier usuario debe de ser capaz de visualizar todas las películas que se reproducirán en un cine en un día específico
+
+---------
+
+**Caso de uso:** 
+
+**Actor:**  
+
+**Final esperado:** 
+
+**Final fallido:** 
+
+**Responsables:** @Dreamville-web, @lalo1234321
+
+**Resumen:** 
+
+-------------
+
+
+**Caso de uso:** 
+
+**Actor:**  
+
+**Final esperado:** 
+
+**Final fallido:** 
+
+**Responsables:** @Dreamville-web, @lalo1234321
+
+**Resumen:** 
+
+--------------
+
+**Caso de uso:** 
+
+**Actor:**  
+
+**Final esperado:** 
+
+**Final fallido:** 
+
+**Responsables:** @Dreamville-web, @lalo1234321
+
+**Resumen:** 
+
+------------------
+
+**Caso de uso:** 
+
+**Actor:**  
+
+**Final esperado:** 
+
+**Final fallido:** 
+
+**Responsables:** @Dreamville-web, @lalo1234321
+
+**Resumen:** 
+
+-------------------
+**Caso de uso:** 
+
+**Actor:**  
+
+**Final esperado:** 
+
+**Final fallido:** 
+
+**Responsables:** @Dreamville-web, @lalo1234321
+
+**Resumen:** 
+
+
 **Diagrama er**
 
 ![Proyecto Cine - Diagrama ER](https://user-images.githubusercontent.com/64877172/100386466-0a350900-2feb-11eb-9857-e1149255faa5.png)
