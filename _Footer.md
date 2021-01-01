@@ -208,32 +208,32 @@ Tareas a realizar creando su endpoint correspondiente
 
 ---------
 
-**Caso de uso:** 
+**Caso de uso:** Un cliente compra un ticket para la función de una película en un cine, en una sala, en un asiento y en una película específica.
 
-**Actor:**  
+**Actor:**  cliente
 
-**Final esperado:** 
+**Final esperado:** El cliente logra comprar un ticket para la función a la que asistirá 
 
-**Final fallido:** 
+**Final fallido:** El asiento de la película que quiere comprar ya ha sido comprado, no se proporciona un token válido.
 
 **Responsables:** @Dreamville-web, @lalo1234321
 
-**Resumen:** 
+**Resumen:**  El cliente  debe de logearse y elegir un cine con su día para poder elegir una función, al elegir la función tendrá que elegir el asiento y así podrá comprar el boleto.
 
 -------------
 
 
-**Caso de uso:** 
+**Caso de uso:** Un administrador podrá ver todos los tickets  que se han comprado para un cine
 
-**Actor:**  
+**Actor:**  Administrador
 
-**Final esperado:** 
+**Final esperado:** El administrador logra ver todos los tickets que se han comprado en un cine
 
-**Final fallido:** 
+**Final fallido:**  El usuario no es administrador
 
 **Responsables:** @Dreamville-web, @lalo1234321
 
-**Resumen:** 
+**Resumen:**  EL administrador necesita logearse y acceder al apartado para visualizar todos los tickets vendidos en un cine
 
 --------------
 
